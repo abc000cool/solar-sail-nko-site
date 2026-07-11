@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Paper — The Joint Pareto Envelope of Heliocentric Displaced NKOs</title>
+  <meta name="description" content="Full text: the joint Pareto envelope of heliocentric circular displaced non-Keplerian orbits under the McInnes optical sail force model." />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <style>
+    body { background: #060709; }
+    body::before {
+      content: "";
+      position: fixed; inset: 0; z-index: 0; pointer-events: none;
+      background:
+        radial-gradient(60rem 40rem at 85% -10%, rgba(224, 164, 88, 0.07), transparent 60%),
+        radial-gradient(50rem 36rem at -10% 110%, rgba(143, 184, 216, 0.05), transparent 60%);
+    }
+  </style>
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+
+  <nav class="nav">
+    <a class="wordmark" href="/">Heliocentric<em>&nbsp;/&nbsp;</em>NKO</a>
+    <div class="links">
+      <a href="/">Overview</a>
+      <a href="/paper.html" aria-current="page">Paper</a>
+      <a href="https://github.com/abc000cool/solar-sail-nko-site" target="_blank" rel="noopener">Source</a>
+    </div>
+  </nav>
+
+  <main class="paper-main">
+    <header class="paper-head">
+      <div class="kicker">Preprint · July 2026</div>
+      <h1>The joint Pareto envelope of heliocentric circular displaced
+        non-Keplerian orbits under the McInnes optical sail force model</h1>
+      <div class="byline">Ansh Pathak</div>
+      <div class="venue">Independent Researcher · prepared for AIAA JGCD</div>
+
+      <div class="abstract">
+        <h3>Abstract</h3>
+        <p>
+          Heliocentric displaced non-Keplerian orbits (NKOs) enable
+          solar-observation, high-latitude Earth-observation, and space-weather
+          mission concepts that no Keplerian orbit can access. Prior feasibility
+          maps of these orbits rely on an ideal cos²α reflector or reduced
+          optical models, and single-target optimisation studies do not resolve
+          the joint sail-loading–displacement–transfer-time trade space. This
+          paper computes the joint Pareto envelope of achievable displacement
+          and minimum transfer time under the full six-coefficient McInnes
+          optical force model, together with a controllability penalty map that
+          quantifies the linearised open-loop instability across the (ρ, z)
+          parameter space. The optical model raises the required lightness
+          number by a median factor of 1.23 relative to the ideal reflector for
+          the minimum-lightness orbit family, and its thrust-cone ceiling of
+          55.5° removes 4.9% of the ideal-feasible territory of the
+          Earth-synchronous (Type III) family relevant to sub-L₁ space-weather
+          missions. Across two decades of sail loading (5–150 g m⁻²), the
+          minimum time to reach the achievable displacement envelope from a
+          1-au parking orbit is found to be nearly invariant at 0.36–0.39
+          years. All results are produced by an open-source Python framework
+          built on CasADi and IPOPT; the framework reproduces published
+          benchmark results to 0.1–0.2% and exhibits spectral mesh convergence,
+          with every converged trajectory re-propagated through an independent
+          dynamics implementation.
+        </p>
+      </div>
+
+      <div class="paper-actions">
+        <a class="btn" href="/paper/heliocentric-nko-pareto.pdf" download>Download PDF
+          <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M8 2.5v8m0 0L4.8 7.3M8 10.5l3.2-3.2M3 13.5h10"/></svg>
+        </a>
+        <a class="btn ghost" href="#cite">Cite this work</a>
+      </div>
+    </header>
+
+    <div class="pages" id="pages" aria-label="Rendered paper pages"></div>
+
+    <section class="cite" id="cite">
+      <header>
+        <span>BibTeX</span>
+        <button id="copy-bib" type="button">Copy</button>
+      </header>
+      <pre id="bibtex">@article{<span class="v">pathak2026nko</span>,
+  <span class="k">author</span>  = {Pathak, Ansh},
+  <span class="k">title</span>   = {The Joint {P}areto Envelope of Heliocentric Circular Displaced
+             Non-{K}eplerian Orbits under the {M}c{I}nnes Optical Sail Force Model},
+  <span class="k">year</span>    = {2026},
+  <span class="k">month</span>   = jul,
+  <span class="k">note</span>    = {Preprint},
+}</pre>
+    </section>
+  </main>
+
+  <footer>
+    <span>Heliocentric displaced non-Keplerian orbits · optical Pareto envelope</span>
+    <span>
+      <a href="/">Overview</a>&ensp;·&ensp;
+      <a href="https://github.com/abc000cool/solar-sail-nko-site" target="_blank" rel="noopener">GitHub</a>
+    </span>
+    <span>© 2026 Ansh Pathak · MIT</span>
+  </footer>
+
+  <script type="module" src="/src/paper.js"></script>
+</body>
+</html>

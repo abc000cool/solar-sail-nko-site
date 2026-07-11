@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Heliocentric Displaced Non-Keplerian Orbits — The Optical Pareto Envelope</title>
+  <meta name="description" content="Mapping where a solar sail can hover above the ecliptic — the joint Pareto envelope of heliocentric displaced non-Keplerian orbits under the full McInnes optical force model." />
+  <meta property="og:title" content="Heliocentric Displaced Non-Keplerian Orbits" />
+  <meta property="og:description" content="Where can a solar sail hover? The optical Pareto envelope of displaced non-Keplerian orbits." />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+</head>
+<body>
+  <canvas id="gl" aria-hidden="true"></canvas>
+  <div class="vignette" aria-hidden="true"></div>
+  <div class="grain" aria-hidden="true"></div>
+
+  <nav class="nav">
+    <a class="wordmark" href="/">Heliocentric<em>&nbsp;/&nbsp;</em>NKO</a>
+    <div class="links">
+      <a href="/" aria-current="page">Overview</a>
+      <a href="/paper.html">Paper</a>
+      <a href="https://github.com/abc000cool/solar-sail-nko-site" target="_blank" rel="noopener">Source</a>
+    </div>
+  </nav>
+
+  <main id="story">
+
+    <!-- I · hero ----------------------------------------------------------- -->
+    <section class="panel" data-scene="hero" data-align="left" style="min-height:100vh">
+      <div class="block">
+        <div class="kicker">A study in propellantless flight · 2026</div>
+        <h1 class="hero-title">Orbits that<br /><span class="thin">hang above</span><br />the ecliptic.</h1>
+        <p>
+          Every planet, probe, and grain of dust obeys the same rule: its orbital
+          plane passes through the Sun. A solar sail — pushed continuously by
+          light itself — is the rare machine that can break it.
+        </p>
+        <div class="hero-meta">
+          <span><b>Ansh&nbsp;Pathak</b>&nbsp;· Independent Researcher</span>
+          <span>Preprint&nbsp;·&nbsp;<b>July 2026</b></span>
+        </div>
+      </div>
+      <div class="scroll-cue">Scroll</div>
+    </section>
+
+    <!-- II · the rule ------------------------------------------------------ -->
+    <section class="panel" data-scene="ecliptic" data-align="right">
+      <div class="block">
+        <div class="kicker">I &nbsp;·&nbsp; The rule</div>
+        <h2>Gravity keeps every orbit in its plane.</h2>
+        <p>
+          In the two-body problem, angular momentum pins each orbit to a plane
+          containing the Sun's center. Nothing that merely coasts can hold a
+          circular path <strong>displaced above the ecliptic</strong> — the Sun
+          always pulls it back through.
+        </p>
+        <p>
+          To hover off-plane, a spacecraft needs a force that never runs out.
+          Sunlight is that force: at Earth's distance it presses on a perfect
+          mirror with about nine micronewtons per square meter, forever.
+        </p>
+      </div>
+    </section>
+
+    <!-- III · displaced orbits ---------------------------------------------- -->
+    <section class="panel" data-scene="displaced" data-align="left">
+      <div class="block">
+        <div class="kicker">II &nbsp;·&nbsp; The idea</div>
+        <h2>Lift the ring. Keep it turning.</h2>
+        <p>
+          Tilt a sail so radiation pressure balances the out-of-plane pull of
+          gravity, and a circular orbit can be raised bodily above the ecliptic
+          — a <strong>displaced non-Keplerian orbit</strong>. The spacecraft
+          circles a point of empty space above the Sun, synchronized to
+          whatever rotation rate the mission demands.
+        </p>
+        <p>
+          Stations like these see the Sun's poles, watch solar storms from
+          upstream of Earth, and hold vantage points no Keplerian trajectory
+          can reach.
+        </p>
+        <p class="math-note">
+          The lightness number β = σ*/σ — sail loading measured against the
+          critical 1.53 g&thinsp;m<sup>−2</sup> — decides how far the ring can rise.
+        </p>
+      </div>
+    </section>
+
+    <!-- IV · the machine ---------------------------------------------------- -->
+    <section class="panel" data-scene="sail" data-align="right">
+      <div class="block">
+        <div class="kicker">III &nbsp;·&nbsp; The machine</div>
+        <h2>A mirror the size of a court, lighter than paper.</h2>
+        <p>
+          NASA's flight-proven composite sails carry roughly
+          <strong>10 grams per square meter</strong> — aluminized membrane,
+          collapsible booms, and a spacecraft bus folded into the middle. Tilting
+          the membrane steers the thrust; there is no propellant to spend and
+          none to run out of.
+        </p>
+        <p>
+          But a real film is not a perfect mirror. It absorbs. It scatters. It
+          re-radiates heat from its dark side. Every one of those imperfections
+          bends and weakens the push — and the mission maps drawn for ideal
+          mirrors quietly overpromise.
+        </p>
+      </div>
+    </section>
+
+    <!-- V · the ceiling ------------------------------------------------------ -->
+    <section class="panel" data-scene="cone" data-align="left">
+      <div class="block">
+        <div class="kicker">IV &nbsp;·&nbsp; The ceiling</div>
+        <h2>Real photons refuse to push sideways.</h2>
+        <p>
+          Under the full six-coefficient optical model, thrust can never point
+          more than <strong>55.5°</strong> away from the Sun line — a hard
+          geometric ceiling that the ideal cos²α reflector simply doesn't have.
+        </p>
+        <p>
+          This work maps what that ceiling costs. Holding a displaced station
+          demands a median <strong>1.23× more lightness</strong> than the ideal
+          model predicts, and for Earth-synchronous stations sunward of L₁ the
+          cone limit erases <strong>4.9% of the territory</strong> outright.
+        </p>
+        <div class="stats">
+          <div class="stat"><b>55.5°</b><span>max thrust cone angle, Al/Cr Kapton</span></div>
+          <div class="stat"><b>×1.23</b><span>median lightness penalty vs. ideal</span></div>
+          <div class="stat"><b>4.9%</b><span>of sub-L₁ territory excised</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- VI · the map --------------------------------------------------------- -->
+    <section class="panel" data-scene="pareto" data-align="right" style="min-height:190vh">
+      <div class="block">
+        <div class="kicker">V &nbsp;·&nbsp; The map</div>
+        <h2>Seven hundred fifty optimal journeys, one surface.</h2>
+        <p>
+          Each point of light is a converged minimum-time transfer — computed by
+          pseudospectral optimal control under the full optical model — from
+          Earth's orbit to a displaced station. Together they form the
+          <strong>joint Pareto envelope</strong> of sail loading, achievable
+          displacement, and flight time.
+        </p>
+        <p>
+          The surprise: across two decades of sail loading, the time to reach
+          the edge of the possible stays almost constant —
+          <strong>0.36 to 0.39 years</strong>. Heavier sails climb slower, but
+          their ceiling sits proportionally lower.
+        </p>
+        <div class="stats">
+          <div class="stat"><b>750</b><span>converged optimal transfers</span></div>
+          <div class="stat"><b>100%</b><span>solver convergence, 2,542 solves</span></div>
+          <div class="stat"><b>0.36–0.39<sup>&nbsp;yr</sup></b><span>time to the envelope, all loadings</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- VII · coda ------------------------------------------------------------ -->
+    <section class="panel" data-scene="coda" data-align="center" style="min-height:120vh">
+      <div class="block">
+        <div class="kicker">The paper</div>
+        <h2>Mapped, validated, and open to&nbsp;the&nbsp;decimal.</h2>
+        <p>
+          Feasibility envelopes, the Pareto surface, and a controllability map of
+          the family's instability — every figure reproducible from an
+          open-source pipeline, benchmarked against the published literature to
+          within 0.2%.
+        </p>
+        <div class="cta-row">
+          <a class="btn" href="/paper.html">Read the paper
+            <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M3 8h10M9 3.5 13.5 8 9 12.5"/></svg>
+          </a>
+          <a class="btn ghost" href="/paper/heliocentric-nko-pareto.pdf" download>Download PDF</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <span>Heliocentric displaced non-Keplerian orbits · optical Pareto envelope</span>
+    <span>
+      <a href="/paper.html">Paper</a>&ensp;·&ensp;
+      <a href="https://github.com/abc000cool/solar-sail-nko-site" target="_blank" rel="noopener">GitHub</a>&ensp;·&ensp;
+      <a href="/paper/heliocentric-nko-pareto.pdf" download>PDF</a>
+    </span>
+    <span>© 2026 Ansh Pathak · MIT</span>
+  </footer>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
