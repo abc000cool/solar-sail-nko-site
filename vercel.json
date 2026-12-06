@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/ansh-pathak",
+      "destination": "/ansh-pathak.html"
+    }
+  ]
+}

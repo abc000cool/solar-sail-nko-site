@@ -7,6 +7,7 @@ export default defineConfig({
       input: {
         main: resolve(__dirname, "index.html"),
         paper: resolve(__dirname, "paper.html"),
+        author: resolve(__dirname, "ansh-pathak.html"),
       },
     },
     chunkSizeWarningLimit: 1200,
